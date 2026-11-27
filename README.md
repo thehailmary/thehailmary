@@ -7,7 +7,7 @@
 </h2>
 
 <h3 align="center">
-✦ һe/һіm ⌣⌣ multiple fandoms ﹙ᑲmf﹚!!! (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
+✦ һe/һіm ⌣⌣ in multiple fandoms ﹙ᑲmf﹚!!! (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
 </h3>
 
 
@@ -69,4 +69,4 @@
   <a href="https://t.me/siglais"><img src="https://cdn-icons-png.flaticon.com/128/1946/1946503.png" height="35" alt="telegram logo" /></a>&nbsp;<a href="https://discord.com/users/1065944916884213781"><img src="https://cdn-icons-png.flaticon.com/128/4945/4945973.png" height="35" alt="discord logo" /></a>
 </div>
 
-<img src="https://i.ibb.co.com/9J2vv61/Untitled82-20261127135343.webp" alt="Untitled82 20261127135343" width="200" />
+<img src="https://i.ibb.co.com/9J2vv61/Untitled82-20261127135343.webp" alt="Untitled82 20261127135343" width="300" />
