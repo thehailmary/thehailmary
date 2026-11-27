@@ -2,9 +2,9 @@
 <tr>
 <td width="55%" align="center" valign="middle">
 
-<h1 align="center">
-𓆩 ﹫𝒇𝘪𝘯𝘯’𝘴 𝒈𝘪𝘵𝘩𝘶𝘣 𓆪
-</h1>
+<h2 align="center">
+﹫𝒇𝘪𝘯𝘯’𝘴 𝒈𝘪𝘵𝘩𝘶𝘣
+</h2>
 
 <h3 align="center">
 ✦ һe/һіm ⌣⌣ multiple fandoms ﹙ᑲmf﹚!!! (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
