@@ -7,7 +7,7 @@
 </h1>
 
 <h3 align="center">
-✦ һe/һіm ⌣⌣ ᥣots of fand᥆ms ﹙ᑲmf﹚!!! (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
+✦ һe/һіm ⌣⌣ multiple fandoms ﹙ᑲmf﹚!!! (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
 </h3>
 
 
