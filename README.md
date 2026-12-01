@@ -72,7 +72,7 @@
     <td>
       <img align="left" width="300" src="https://i.ibb.co.com/xSp7dDzJ/Untitled86-20261130193347.webp" alt="Doctor Strange">
       <div align="center">
-        <h4>𝐑USSIAN 𝐒ERV</h4>
+        <h3>𝐑ussian 𝐒erver</h3>
         <p>
           Во-первых, я вообще не русский! Я просто учил русский язык несколько лет назад, поэтому немного знаю его.<br>
           Но в основном я пользуюсь переводчиком, так что сорян за долгие ответы!
