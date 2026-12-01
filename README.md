@@ -3,11 +3,11 @@
 <td width="55%" align="center" valign="middle">
 
 <h2 align="center">
-﹫𝒇𝘪𝘯𝘯’𝘴 𝒈𝘪𝘵𝘩𝘶𝘣
+﹫𝙁𝘪𝘯𝘯’𝘴 𝙂𝘪𝘵𝘩𝘶𝘣
 </h2>
 
-<h3 align="center">
-✦ һe/һіm ⌣⌣ lots of fandoms﹙ᑲmf﹚!!!
+<h2 align="center">
+✦ һe/һіm ⌣⌣ iᥒd / eᥒg !
   <br>
   (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
 </h3>
@@ -66,9 +66,24 @@
 
 <img src="https://i.ibb.co.com/KzrBJkRG/Untitled81-20261127100812.webp" alt="Untitled81 20261127100812" border="0">
 
-<div align="center">
-  <h5>hey, send me a text ?</h5>
-  <a href="https://t.me/siglais"><img src="https://cdn-icons-png.flaticon.com/128/1946/1946503.png" height="35" alt="telegram logo" /></a>&nbsp;<a href="https://discord.com/users/1065944916884213781"><img src="https://cdn-icons-png.flaticon.com/128/4945/4945973.png" height="35" alt="discord logo" /></a>
-</div>
-
-<img src="https://i.ibb.co.com/9J2vv61/Untitled82-20261127135343.webp" alt="Untitled82 20261127135343" width="300" />
+<table>
+  <tr>
+    <td>
+      <img align="left" width="300" src="https://i.ibb.co.com/xSp7dDzJ/Untitled86-20261130193347.webp" alt="Doctor Strange">
+      <div align="center">
+        <h4>𝐑USSIAN 𝐒ERV</h4>
+        <p>
+          Во-первых, я вообще не русский! Я просто учил русский язык несколько лет назад, поэтому немного знаю его.<br>
+          Но в основном я пользуюсь переводчиком, так что сорян за долгие ответы!
+        </p>
+        <h4>𝐒ocials</h4>
+        <a href="https://t.me/siglais">
+          <img width="32" src="https://i.ibb.co.com/DHrymPrZ/Untitled89-20261201191825.webp" alt="Telegram">
+        </a>
+        <a href="https://discord.com/users/1065944916884213781">
+          <img width="32" src="https://i.ibb.co.com/TStvqYy/Untitled89-20261201191818.webp" alt="Discord">
+        </a>
+      </div>
+    </td>
+  </tr>
+</table>
