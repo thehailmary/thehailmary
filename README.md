@@ -10,8 +10,9 @@
 ✦ һe/һіm ⌣⌣ iᥒd / eᥒg !
   <br>
   (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
+  <br>
+  <br>
 </h3>
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&style=italic&size=34&duration=4000&pause=1000&color=A8C9BE&center=true&vCenter=true&width=700&height=42&lines=Project+Hail+Mary;Marvel;Little+Nightmares;Sally+Face;Adventure+Time;Etc+.+.+.;" alt="Fandoms" /><br />
