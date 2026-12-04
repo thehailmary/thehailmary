@@ -43,9 +43,16 @@
   <br>
 і ᥲm friendly, feel free to int!
   <br>
-  i might be a bit awkward at first though, haha
+  i might be a bit awkward at first though,
 <br>
-  what else do i put here
+  cudd very encouraged,
+<br>
+  I don't want my pixels to be lonely
+<br>
+<br>
+  profic
+  <br>
+  ¯\_(ツ)_/¯
 <br>
 <br>
   ხᥲsic ძni :
@@ -55,11 +62,6 @@
    radqueer, map, pro-c, racist, sexist,
   <br>
   etc.
-  <br>
-  <br>
-  profic
-  <br>
-  ¯\_(ツ)_/¯
   <br>
   <br>
 </details>
@@ -79,10 +81,10 @@
         </p>
         <h4>𝐒ocials</h4>
         <a href="https://t.me/siglais">
-          <img width="32" src="https://i.ibb.co.com/DHrymPrZ/Untitled89-20261201191825.webp" alt="Telegram">
+          <img width="35" src="https://i.ibb.co.com/DHrymPrZ/Untitled89-20261201191825.webp" alt="Telegram">
         </a>
         <a href="https://discord.com/users/1065944916884213781">
-          <img width="32" src="https://i.ibb.co.com/TStvqYy/Untitled89-20261201191818.webp" alt="Discord">
+          <img width="35" src="https://i.ibb.co.com/TStvqYy/Untitled89-20261201191818.webp" alt="Discord">
         </a>
       </div>
     </td>
