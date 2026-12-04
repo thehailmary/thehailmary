@@ -2,9 +2,9 @@
 <tr>
 <td width="55%" align="center" valign="middle">
 
-<h2 align="center">
+<h1 align="center">
 ﹫𝙁𝘪𝘯𝘯’𝘴 𝙂𝘪𝘵𝘩𝘶𝘣
-</h2>
+</h1>
 
 <h2 align="center">
 ✦ һe/һіm ⌣⌣ ¹¹⁄₁₂ !
