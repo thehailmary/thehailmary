@@ -6,13 +6,13 @@
 ﹫𝙁𝘪𝘯𝘯’𝘴 𝙂𝘪𝘵𝘩𝘶𝘣
 </h1>
 
-<h2 align="center">
+<h3 align="center">
 ✦ һe/һіm ⌣⌣ ¹¹⁄₁₂ !
   <br>
-  (◝ ⩊ ◜) ᥴ+h always , ᥕ2i ✶
+  (◝ ⩊ ◜) ᥴ+h always , ᥕ2i enc ✶
   <br>
   <br>
-</h2>
+</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&style=italic&size=34&duration=4000&pause=1000&color=A8C9BE&center=true&vCenter=true&width=700&height=42&lines=Project+Hail+Mary;Marvel;Little+Nightmares;Sally+Face;Adventure+Time;Etc+.+.+.;" alt="Fandoms" /><br />
@@ -50,12 +50,12 @@
   I don't want my pixels to be lonely
 <br>
 <br>
-  profic
+  more in strawpage (wip)
   <br>
   ¯\_(ツ)_/¯
 <br>
 <br>
-  ხᥲsic ძni :
+  ძni :
     <br>
   homophobic, transphobic, ableist,
   <br>
