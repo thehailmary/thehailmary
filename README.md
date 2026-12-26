@@ -2,32 +2,28 @@
 <tr>
 <td width="55%" align="center" valign="middle">
 
-<h1 align="center">
-﹫𝙁𝘪𝘯𝘯’𝘴 𝙂𝘪𝘵𝘩𝘶𝘣
-</h1>
+<p align="center">
+  <p>ㅤ</p>
+  <img src="https://i.ibb.co/0jh7gcQm/Untitled133-20261226174934.png" alt="Finn's Github" width="300" />
+</p>
 
-<h3 align="center">
-✦ һe/һіm ⌣⌣ ¹¹⁄₁₂ !
-  <br>
-  (◝ ⩊ ◜) ᥴ+h always , ᥕ2i enc ✶
-  <br>
-  <br>
-</h3>
+<p align="center">
+  <img src="https://i.ibb.co/5XgkKdtq/Untitled133-20261226174802.png" alt="Finn's Github" width="290" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&style=italic&size=34&duration=4000&pause=1000&color=A8C9BE&center=true&vCenter=true&width=700&height=42&lines=Project+Hail+Mary;Marvel;Little+Nightmares;Sally+Face;Adventure+Time;Etc+.+.+.;" alt="Fandoms" /><br />
 </p>
   
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thehailmary&label=PROFILE%20VIEWS&color=977851&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/thehailmary?label=FOLLOWERS&style=for-the-badge&color=ce9e62&logo=github" alt="Followers" /><br />
-  <img src="https://img.shields.io/github/stars/thehailmary?label=STARS&style=for-the-badge&color=e8b16d&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=thehailmary&label=𖥔&color=B69F8C&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/thehailmary?label=%E2%98%85&style=flat&color=A96D87" alt="Followers" /><br />
 </p>
 
 </td>
 <td width="45%" align="center" valign="middle">
 
-<a href="https://ibb.co.com/JF5kffgZ"><img src="https://i.ibb.co.com/XkSJhhMH/Untitled82-20261127101604.webp" alt="Untitled82 20261127101604" border="0"></a>
+<img src="https://i.ibb.co/nqskcGnn/Untitled134-20261226181132.png" width="380" />
 
 </td>
 </tr>
@@ -67,26 +63,56 @@
 </details>
 </table>
 
-<img src="https://i.ibb.co.com/KzrBJkRG/Untitled81-20261127100812.webp" alt="Untitled81 20261127100812" border="0">
+<img src="https://i.ibb.co/3mz8MWG5/Untitled81-20261226190321.png" alt="Untitled81 20261226190321" border="0">
 
 <table>
   <tr>
-    <td>
-      <img align="left" width="300" src="https://i.ibb.co.com/xSp7dDzJ/Untitled86-20261130193347.webp" alt="Doctor Strange">
-      <div align="center">
-        <h3>𝐑ussian 𝐒erver</h3>
-        <p>
-          Во-первых, я вообще не русский! Я просто учил русский язык несколько лет назад, поэтому немного знаю его.<br>
-          Но в основном я пользуюсь переводчиком, так что сорян за долгие ответы!
-        </p>
-        <h4>𝐒ocials</h4>
+    <td width="50%" align="center">
+      <img src="https://i.ibb.co/b5hHvYdt/Untitled133-20261226165601.png" width="380" />
+    </td> 
+    <td width="50%" align="center">
+        <a href="https://rentry.co/PETERQUlLL">
+          <img width="300" src="https://i.ibb.co/NdZLvfN9/Untitled81-20261226191745.png" alt="Rentry">
+        </a>
+            <details>
+        <summary></summary>
+          <img width="250" src="https://i.ibb.co/KcS1DQMH/Untitled135-20261226200313.png" alt="creds">
+      </details>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" align="center">
+    <details>
+        <summary></summary>
+          <img width="350" src="https://i.ibb.co/67bqfXwr/Untitled135-20261226195110.png" alt="fandoms">
+      </details>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://i.ibb.co/JY6qQTk/Untitled133-20261226165556.png" width="380" />
+    </td>
+  </tr>
+</table>
+
+<img width="450" src="https://i.ibb.co/zhM6HNpt/Untitled81-20261226191817.png" alt="decor" border="0">
+
+<table>
+  <tr>
+<td align="center" valign="middle">
+  
+<details>
+<summary>RU SERVER</summary>
+  <br>
+Во-первых, я вообще не русский! Я просто учил русский язык несколько лет назад, поэтому немного знаю его.
+  <br>
+Но в основном я пользуюсь переводчиком, так что сорян за долгие ответы!
+  <br>
+  <br>
         <a href="https://t.me/siglais">
           <img width="35" src="https://i.ibb.co.com/DHrymPrZ/Untitled89-20261201191825.webp" alt="Telegram">
         </a>
         <a href="https://discord.com/users/1065944916884213781">
           <img width="35" src="https://i.ibb.co.com/TStvqYy/Untitled89-20261201191818.webp" alt="Discord">
         </a>
-      </div>
-    </td>
-  </tr>
+</details>
 </table>
