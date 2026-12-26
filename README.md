@@ -4,11 +4,11 @@
 
 <p align="center">
   <p>ㅤ</p>
-  <img src="https://i.ibb.co/0jh7gcQm/Untitled133-20261226174934.png" alt="Finn's Github" width="300" />
+  <img src="https://i.ibb.co/0jh7gcQm/Untitled133-20261226174934.png" alt="rylandgraceiloveyou" width="300" />
 </p>
 
 <p align="center">
-  <img src="https://i.ibb.co/5XgkKdtq/Untitled133-20261226174802.png" alt="Finn's Github" width="290" />
+  <img src="https://i.ibb.co/5XgkKdtq/Untitled133-20261226174802.png" alt="phmisengravedinme" width="290" />
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </td>
 <td width="45%" align="center" valign="middle">
 
-<img src="https://i.ibb.co/nqskcGnn/Untitled134-20261226181132.png" width="380" />
+<img src="https://i.ibb.co/nqCqv45z/Untitled136-20261226201907.png" width="380" />
 
 </td>
 </tr>
